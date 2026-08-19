@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+
+# Optional, for full XAI section (SHAP + LIME).
+# The script runs fine without these too — it will just skip those two blocks.
+shap
+lime
